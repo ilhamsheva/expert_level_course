@@ -1,0 +1,12 @@
+import { describe, expect, it } from "vitest";
+import NotFoundError from "../NotFoundError.js";
+
+describe('NotFoundError', () => {
+    it('should create NotFoundError correctly', () => {
+        const notFoundError = new NotFoundError('not found error!');
+
+        expect(notFoundError.statusCode).toEqual(404);
+        expect(notFoundError.message).toEqual('not found error!');
+        expect(notFoundError.name).toEqual('NotFoundError');
+    });
+});
